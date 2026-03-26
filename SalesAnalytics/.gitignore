@@ -1,0 +1,16 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+db.sqlite3
+
+# Uploads & Media (Nơi chứa file excel, csv bạn muốn bỏ qua)
+media/
+uploads/
+*.csv
+*.xlsx
+
+# Editor settings
+.vscode/
+.idea/
